@@ -2,7 +2,7 @@
 # CONFIGURAÇÃO DOS AMBIENTES
 # ==========================================
 @URL_LOCAL = http://localhost:3000
-@URL_RAILWAY = https://projimplantar-production.up.railway.app
+@URL_RAILWAY = https://projimplantarrailway-production.up.railway.app
 
 # Escolha qual ambiente testar alterando a variável abaixo nas requisições
 @URL = {{URL_RAILWAY}}

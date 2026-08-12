@@ -1,0 +1,21 @@
+# configuração local
+
+PORT = 3000
+DB_NOME = 'db_ecom'
+DB_USUARIO = 'root'
+DB_SENHA = 'senai'
+DB_HOST = 'localhost'
+DB_PORT = 3306
+
+# Porta do servidor Express
+PORT=3000
+
+# Opção 1: String de Conexão Completa (URI)
+#            mysql://{usuario} : {Senha} @  {Host do railway} : {Porta} / {Banco}
+DATABASE_URL=mysql://root:senha_do_railway@yamabiko.proxy.rlwy.net:39455/railway
+
+# Opção 2: Variáveis de Ambiente Decompostas (Separadas)
+DB_USUARIO=root
+DB_SENHA=senha_do_railway
+DB_HOST=yamabiko.proxy.rlwy.net
+DB_PORT=39455
